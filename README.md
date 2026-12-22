@@ -12,6 +12,7 @@
 ## Table of Contents
 
 - [Overview](#overview)
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [Tech Stack](#tech-stack)
 - [Quick Start](#quick-start)
@@ -27,6 +28,18 @@
 ## Overview
 
 FocusFlow is a productivity dashboard and a hands-on reference for **modern React state management and rendering performance**. All task logic lives in a pure **reducer**. A **custom hook** (`useTasks`) wraps the reducer and handles persistence. The UI uses **concurrent rendering features** to keep typing smooth while it filters.
+
+## Screenshots
+
+<img src="screenshots/kanban-light.png" alt="FocusFlow React Kanban board with To Do, In Progress and Done columns" width="100%">
+<p align="center"><sub>Kanban board with live stats (light theme)</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/kanban-dark.png" alt="FocusFlow Kanban board in dark mode" width="100%"><br><sub>Dark mode</sub></td>
+    <td width="50%" align="center"><img src="screenshots/search.png" alt="FocusFlow instant task search using useTransition and useDeferredValue" width="100%"><br><sub>Instant search with useTransition / useDeferredValue</sub></td>
+  </tr>
+</table>
 
 ## Features
 
