@@ -1,0 +1,220 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+/* ===== APP ===== */
+.app {
+  display: flex;
+  height: 100vh;
+  background: #f8fafc;
+  color: #111;
+}
+
+/* ===== DARK MODE ===== */
+.dark {
+  background: #020617;
+  color: white;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 260px;
+  background: linear-gradient(180deg, #0f172a, #1e293b);
+  color: white;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sidebar h2 {
+  font-size: 22px;
+}
+
+.sidebar button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+}
+
+/* ===== MAIN ===== */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== HEADER ===== */
+.header {
+  height: 65px;
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  font-weight: 600;
+}
+
+/* ===== CONTENT ===== */
+.content {
+  padding: 20px;
+  background: #f1f5f9;
+  flex: 1;
+}
+
+/* ===== INPUT ===== */
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+}
+
+.input-box button {
+  padding: 12px 16px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  border-radius: 10px;
+}
+
+/* ===== SEARCH ===== */
+.search {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  width: 100%;
+}
+
+/* ===== STATS ===== */
+.stats {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.stats div {
+  flex: 1;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* ===== KANBAN ===== */
+.kanban {
+  display: flex;
+  gap: 20px;
+}
+
+/* ===== COLUMN ===== */
+.kanban-column {
+  flex: 1;
+  padding: 15px;
+  border-radius: 12px;
+  background: #e2e8f0;
+  min-height: 300px;
+}
+
+.kanban-column:nth-child(1) {
+  background: #fef3c7;
+}
+
+.kanban-column:nth-child(2) {
+  background: #dbeafe;
+}
+
+.kanban-column:nth-child(3) {
+  background: #dcfce7;
+}
+
+.kanban-column h3 {
+  margin-bottom: 10px;
+}
+
+/* ===== CARD ===== */
+.kanban-card {
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 10px;
+  cursor: grab;
+  transition: all 0.2s ease;
+}
+
+.kanban-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== DARK MODE FIXES ===== */
+.dark .content {
+  background: #020617;
+}
+
+.dark .kanban-column {
+  background: #1e293b;
+}
+
+.dark .kanban-card {
+  background: #0f172a;
+  color: white;
+}
+
+/* ===== GLOBAL DARK MODE ===== */
+body.dark {
+  background: #020617;
+  color: white;
+}
+
+/* MAIN AREAS */
+.dark .main {
+  background: #020617;
+}
+
+.dark .content {
+  background: #020617;
+}
+
+/* HEADER */
+.dark .header {
+  background: #0f172a;
+  color: white;
+  border-color: #1e293b;
+}
+
+/* INPUTS */
+.dark input {
+  background: #0f172a;
+  color: white;
+  border: 1px solid #334155;
+}
+
+/* STATS */
+.dark .stats div {
+  background: #0f172a;
+  color: white;
+}
+
+/* KANBAN */
+.dark .kanban-column {
+  background: #1e293b;
+}
+
+.dark .kanban-card {
+  background: #0f172a;
+  color: white;
+}
